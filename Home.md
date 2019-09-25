@@ -1,3 +1,16 @@
+## Candidates (updating)
+* [Origin of the Golden Mass of Galaxies and Black Holes](https://arxiv.org/pdf/1904.08431.pdf)
+
+* [Cosmological Simulations of Galaxy Formation](https://arxiv.org/pdf/1909.07976.pdf)
+
+* [A Break in Spiral Galaxy Scaling Relations at the Upper Limit of Galaxy Mass](https://arxiv.org/pdf/1909.09080.pdf)
+
+* [Quiescent galaxies 1.5 billion years after the Big Bang and their progenitors](https://arxiv.org/pdf/1909.10540.pdf)
+
+* [Quenching as a Contest between Galaxy Halos and their Central Black Holes](https://arxiv.org/pdf/1909.10817.pdf)
+
+
+
 ### Example
 2019.09.25 
 
