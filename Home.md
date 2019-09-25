@@ -1,10 +1,11 @@
 
 ***
-**Example**
-2019.09.25 
+
+2019.09.25 (Example)
 
 Chengpeng Zhang: [The Fundamental Relation between Halo Mass and Galaxy Group Properties](https://arxiv.org/pdf/1907.01560.pdf) 
  
+## October
 ***
 2019.10.09 
 
@@ -17,6 +18,8 @@ Chengpeng Zhang: [The Fundamental Relation between Halo Mass and Galaxy Group Pr
 ***
 2019.10.30
 
+
+## November
 ***
 2019.11.06
 
@@ -29,6 +32,7 @@ Chengpeng Zhang: [The Fundamental Relation between Halo Mass and Galaxy Group Pr
 ***
 2019.11.27
 
+## December
 ***
 2019.12.04
 
