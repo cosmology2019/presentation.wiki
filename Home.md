@@ -1,7 +1,7 @@
 ## Suggested papers (updating)
 * [Origin of the Golden Mass of Galaxies and Black Holes](https://arxiv.org/pdf/1904.08431.pdf)
 
-* (selected) [Cosmological Simulations of Galaxy Formation](https://arxiv.org/pdf/1909.07976.pdf)
+* (Zhiwei Pan) [Cosmological Simulations of Galaxy Formation](https://arxiv.org/pdf/1909.07976.pdf)
 
 * [A Break in Spiral Galaxy Scaling Relations at the Upper Limit of Galaxy Mass](https://arxiv.org/pdf/1909.09080.pdf)
 
