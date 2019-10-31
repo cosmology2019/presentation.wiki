@@ -9,7 +9,7 @@
 
 * [Quenching as a Contest between Galaxy Halos and their Central Black Holes](https://arxiv.org/pdf/1909.10817.pdf)
 
-* (Zhou Tai) [Supermassive black holes do not correlate with dark matter haloes of galaxies](https://www.nature.com/articles/nature09695) and [How galaxies got their black holes](https://www.nature.com/articles/469305a) 
+* (Tai Zhou) [Supermassive black holes do not correlate with dark matter haloes of galaxies](https://www.nature.com/articles/nature09695) and [How galaxies got their black holes](https://www.nature.com/articles/469305a) 
 
 * (Qinyue Fei) [Supermassive black holes do not correlate with galaxy disks or pseudobulges](https://www.nature.com/articles/nature09694) and [How galaxies got their black holes](https://www.nature.com/articles/469305a) 
 
@@ -59,7 +59,7 @@
 
 2019.11.20
 
-*
+* Tai Zhou: [Supermassive black holes do not correlate with dark matter haloes of galaxies](https://www.nature.com/articles/nature09695) and [How galaxies got their black holes](https://www.nature.com/articles/469305a)
 *
 
 2019.11.27
