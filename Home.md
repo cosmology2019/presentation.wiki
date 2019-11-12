@@ -15,7 +15,7 @@
 
 * (Cheqiu Lv) [Investigating the Hubble Constant Tension -- Two Numbers in the Standard Cosmological Model](https://arxiv.org/pdf/1910.02978.pdf)
 
-* [Planck evidence for a closed Universe and a possible crisis for cosmology](https://arxiv.org/pdf/1911.02087.pdf)
+* (Peng Peng)[Planck evidence for a closed Universe and a possible crisis for cosmology](https://arxiv.org/pdf/1911.02087.pdf)
 
 * [The SAMI Galaxy Survey: The contribution of different kinematic classes to the stellar mass function of nearby galaxies](https://arxiv.org/pdf/1911.01433.pdf)
 
@@ -54,7 +54,7 @@
 
 2019.12.11
 
-*
+*  Peng Peng: [Planck evidence for a closed Universe and a possible crisis for cosmology](https://arxiv.org/pdf/1911.02087.pdf)
 *
 
 2019.12.18
