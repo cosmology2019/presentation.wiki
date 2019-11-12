@@ -19,7 +19,7 @@
 
 * [The SAMI Galaxy Survey: The contribution of different kinematic classes to the stellar mass function of nearby galaxies](https://arxiv.org/pdf/1911.01433.pdf)
 
-* [Impact of AGN feedback on galaxies and their multiphase ISM across cosmic time](https://arxiv.org/pdf/1911.02572.pdf)
+* (Yuxuan Pang)[Impact of AGN feedback on galaxies and their multiphase ISM across cosmic time](https://arxiv.org/pdf/1911.02572.pdf)
 
 * [On the Gas Content, Star Formation Efficiency, and Environmental Quenching of Massive Galaxies in Proto-Clusters at z ≈ 2.0 − 2.5](https://arxiv.org/pdf/1910.13457.pdf)
 
