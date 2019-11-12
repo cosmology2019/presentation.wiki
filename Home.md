@@ -33,7 +33,8 @@
 
 2019.11.13
 
-*
+* Zhiwei Pan:[Cosmological Simulations of Galaxy Formation]
+(https://arxiv.org/pdf/1909.07976.pdf)
 *
 
 2019.11.20
