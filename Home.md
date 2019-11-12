@@ -17,7 +17,7 @@
 
 * (Peng Peng)[Planck evidence for a closed Universe and a possible crisis for cosmology](https://arxiv.org/pdf/1911.02087.pdf)
 
-* [The SAMI Galaxy Survey: The contribution of different kinematic classes to the stellar mass function of nearby galaxies](https://arxiv.org/pdf/1911.01433.pdf)
+* (Yu Qiu)[The SAMI Galaxy Survey: The contribution of different kinematic classes to the stellar mass function of nearby galaxies](https://arxiv.org/pdf/1911.01433.pdf)
 
 * (Yuxuan Pang)[Impact of AGN feedback on galaxies and their multiphase ISM across cosmic time](https://arxiv.org/pdf/1911.02572.pdf)
 
