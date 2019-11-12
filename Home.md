@@ -1,9 +1,9 @@
 ## Suggested papers (updating)
-* (Liu chengqi)[Origin of the Golden Mass of Galaxies and Black Holes](https://arxiv.org/pdf/1904.08431.pdf)
+* (Liu chengqi) [Origin of the Golden Mass of Galaxies and Black Holes](https://arxiv.org/pdf/1904.08431.pdf)
 
 * (Zhiwei Pan) [Cosmological Simulations of Galaxy Formation](https://arxiv.org/pdf/1909.07976.pdf)
 
-* (Zhao Dingyi)[A Break in Spiral Galaxy Scaling Relations at the Upper Limit of Galaxy Mass](https://arxiv.org/pdf/1909.09080.pdf)
+* (Zhao Dingyi) [A Break in Spiral Galaxy Scaling Relations at the Upper Limit of Galaxy Mass](https://arxiv.org/pdf/1909.09080.pdf)
 
 * [Quiescent galaxies 1.5 billion years after the Big Bang and their progenitors](https://arxiv.org/pdf/1909.10540.pdf)
 
@@ -15,13 +15,13 @@
 
 * (Cheqiu Lv) [Investigating the Hubble Constant Tension -- Two Numbers in the Standard Cosmological Model](https://arxiv.org/pdf/1910.02978.pdf)
 
-* (Peng Peng)[Planck evidence for a closed Universe and a possible crisis for cosmology](https://arxiv.org/pdf/1911.02087.pdf)
+* (Peng Peng) [Planck evidence for a closed Universe and a possible crisis for cosmology](https://arxiv.org/pdf/1911.02087.pdf)
 
-* (Yu Qiu)[The SAMI Galaxy Survey: The contribution of different kinematic classes to the stellar mass function of nearby galaxies](https://arxiv.org/pdf/1911.01433.pdf)
+* (Yu Qiu) [The SAMI Galaxy Survey: The contribution of different kinematic classes to the stellar mass function of nearby galaxies](https://arxiv.org/pdf/1911.01433.pdf)
 
-* (Yuxuan Pang)[Impact of AGN feedback on galaxies and their multiphase ISM across cosmic time](https://arxiv.org/pdf/1911.02572.pdf)
+* (Yuxuan Pang) [Impact of AGN feedback on galaxies and their multiphase ISM across cosmic time](https://arxiv.org/pdf/1911.02572.pdf)
 
-* (Jie Lin)[On the Gas Content, Star Formation Efficiency, and Environmental Quenching of Massive Galaxies in Proto-Clusters at z ≈ 2.0 − 2.5](https://arxiv.org/pdf/1910.13457.pdf)
+* (Jie Lin) [On the Gas Content, Star Formation Efficiency, and Environmental Quenching of Massive Galaxies in Proto-Clusters at z ≈ 2.0 − 2.5](https://arxiv.org/pdf/1910.13457.pdf)
 
 
 ***
