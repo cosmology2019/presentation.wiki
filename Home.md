@@ -23,10 +23,6 @@
 
 * [On the Gas Content, Star Formation Efficiency, and Environmental Quenching of Massive Galaxies in Proto-Clusters at z ≈ 2.0 − 2.5](https://arxiv.org/pdf/1910.13457.pdf)
 
-### Example
-2019.09.25 
-
-* Chengpeng Zhang: [The Fundamental Relation between Halo Mass and Galaxy Group Properties](https://arxiv.org/pdf/1907.01560.pdf) 
 
 ***
 
