@@ -66,4 +66,4 @@
 2019.12.25
 
 * Cheqiu Lv: [Investigating the Hubble Constant Tension -- Two Numbers in the Standard Cosmological Model](https://arxiv.org/pdf/1910.02978.pdf)
-* Liu chengqi: [Origin of the Golden Mass of Galaxies and Black Holes]
+* Liu chengqi: [Origin of the Golden Mass of Galaxies and Black Holes] (https://arxiv.org/pdf/1904.08431.pdf)
