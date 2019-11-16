@@ -51,7 +51,7 @@
 
 *  Yuxuan Pang：[Impact of AGN feedback on galaxies and their multiphase ISM across cosmic time](https://arxiv.org/pdf/1911.02572.pdf)
 
-*
+*  Qinyue Fei: [Supermassive black holes do not correlate with galaxy disks or pseudobulges](https://www.nature.com/articles/nature09694) and [How galaxies got their black holes](https://www.nature.com/articles/469305a) 
 
 2019.12.11
 
