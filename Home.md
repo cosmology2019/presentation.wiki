@@ -31,11 +31,6 @@
 ***
 ### November
 
-2019.11.13
-
-* 
-*
-
 2019.11.20
 
 * Tai Zhou: [Supermassive black holes do not correlate with dark matter haloes of galaxies](https://www.nature.com/articles/nature09695) and [How galaxies got their black holes](https://www.nature.com/articles/469305a)
