@@ -25,7 +25,7 @@
 
 * [Universality in the structure of dark matter haloes over twenty orders of magnitude in halo mass](https://arxiv.org/pdf/1911.09720.pdf)
 
-*(Yang Dong) [First Census of Sub-kiloparsec Resolution Metallicity Gradients in Star-forming Galaxies at Cosmic Noon from HST Slitless Spectroscopy](https://arxiv.org/pdf/1911.09841.pdf)
+* (Yang Dong) [First Census of Sub-kiloparsec Resolution Metallicity Gradients in Star-forming Galaxies at Cosmic Noon from HST Slitless Spectroscopy](https://arxiv.org/pdf/1911.09841.pdf)
 
 * [Are galactic star formation and quenching governed by local, global or environmental phenomena?](https://arxiv.org/pdf/1911.08857.pdf)
 
