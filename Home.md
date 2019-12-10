@@ -60,12 +60,13 @@
 
 2019.12.18
 
-* Jie Lin: [On the Gas Content, Star Formation Efficiency, and Environmental Quenching of Massive Galaxies in Proto-Clusters at z ≈ 2.0 − 2.5](https://arxiv.org/pdf/1910.13457.pdf)
+*  Liu chengqi: [Origin of the Golden Mass of Galaxies and Black Holes](https://arxiv.org/pdf/1904.08431.pdf)
 
 * Jiayin Shen: [Quiescent galaxies 1.5 billion years after the Big Bang and their progenitors](https://arxiv.org/pdf/1909.10540.pdf)
 
 2019.12.25
 
 * Cheqiu Lv: [Investigating the Hubble Constant Tension -- Two Numbers in the Standard Cosmological Model](https://arxiv.org/pdf/1910.02978.pdf)
-* Liu chengqi: [Origin of the Golden Mass of Galaxies and Black Holes](https://arxiv.org/pdf/1904.08431.pdf)
+
+* Jie Lin: [On the Gas Content, Star Formation Efficiency, and Environmental Quenching of Massive Galaxies in Proto-Clusters at z ≈ 2.0 − 2.5](https://arxiv.org/pdf/1910.13457.pdf)
 
