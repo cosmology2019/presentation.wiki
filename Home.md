@@ -5,7 +5,7 @@
 
 * (Zhao Dingyi) [A Break in Spiral Galaxy Scaling Relations at the Upper Limit of Galaxy Mass](https://arxiv.org/pdf/1909.09080.pdf)
 
-* (Jiayin Shen) [Quiescent galaxies 1.5 billion years after the Big Bang and their progenitors](https://arxiv.org/pdf/1909.10540.pdf)
+* [Quiescent galaxies 1.5 billion years after the Big Bang and their progenitors](https://arxiv.org/pdf/1909.10540.pdf)
 
 * [Quenching as a Contest between Galaxy Halos and their Central Black Holes](https://arxiv.org/pdf/1909.10817.pdf)
 
@@ -23,7 +23,7 @@
 
 * (Jie Lin) [On the Gas Content, Star Formation Efficiency, and Environmental Quenching of Massive Galaxies in Proto-Clusters at z ≈ 2.0 − 2.5](https://arxiv.org/pdf/1910.13457.pdf)
 
-* [Universality in the structure of dark matter haloes over twenty orders of magnitude in halo mass](https://arxiv.org/pdf/1911.09720.pdf)
+* (Jiayin Shen) [Universality in the structure of dark matter haloes over twenty orders of magnitude in halo mass](https://arxiv.org/pdf/1911.09720.pdf)
 
 * (Yang Dong) [First Census of Sub-kiloparsec Resolution Metallicity Gradients in Star-forming Galaxies at Cosmic Noon from HST Slitless Spectroscopy](https://arxiv.org/pdf/1911.09841.pdf)
 
