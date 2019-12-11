@@ -60,9 +60,9 @@
 
 2019.12.18
 
-*  Liu chengqi: [Origin of the Golden Mass of Galaxies and Black Holes](https://arxiv.org/pdf/1904.08431.pdf)
+* Liu chengqi: [Origin of the Golden Mass of Galaxies and Black Holes](https://arxiv.org/pdf/1904.08431.pdf)
 
-* Jiayin Shen: [Quiescent galaxies 1.5 billion years after the Big Bang and their progenitors](https://arxiv.org/pdf/1909.10540.pdf)
+* Jiayin Shen: [Universality in the structure of dark matter haloes over twenty orders of magnitude in halo mass](https://arxiv.org/pdf/1911.09720.pdf)
 
 2019.12.25
 
